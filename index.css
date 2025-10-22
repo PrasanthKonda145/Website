@@ -1,0 +1,230 @@
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Flex utility classes */
+.flex {
+  display: flex;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.space-evenly {
+  justify-content: space-evenly;
+}
+
+/* Navigation */
+nav {
+  padding: 20px;
+  background-color: lightpink;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav img {
+  height: 40px;
+}
+
+#cart {
+  display: flex;
+  align-items: center;
+}
+
+#cart p {
+  margin-left: 10px;
+}
+
+/* Header Section */
+header {
+  background-color: blue;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.header-text h1 {
+  font-size: 3em;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.header-text h5 {
+  font-size: 1.5em;
+  margin-top: 10px;
+}
+
+/* Section Container */
+.section-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.section {
+  flex: 1 1 45%;
+  background-color: lightpink;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.container div {
+  flex: 1 1 30%;
+  text-align: center;
+}
+
+.books,
+.games,
+.crafts {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.buy {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.buy p {
+  font-size: 1.2em;
+}
+
+.button {
+  cursor: pointer;
+  padding: 10px;
+  background-color: blue;
+  border-radius: 5px;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.button img {
+  margin-left: 10px;
+}
+
+/* Footer Section */
+footer {
+  background-color: lightpink;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+footer h2,
+footer h3,
+footer p {
+  margin: 0;
+}
+
+footer img {
+  height: 50px;
+  margin-left: 10px;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .header-text h1 {
+    font-size: 2em;
+  }
+
+  .header-text h5 {
+    font-size: 1.2em;
+  }
+
+  .section-container {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .section {
+    flex: 1 1 100%;
+    margin-bottom: 20px;
+  }
+
+  .container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .container div {
+    flex: 1 1 100%;
+  }
+
+  #cart {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+  .header-text h1 {
+    font-size: 2.5em;
+  }
+
+  .section-container {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .section {
+    flex: 1 1 45%;
+  }
+
+  .container div {
+    flex: 1 1 45%;
+  }
+}
+
+/* Large Screen Styles */
+@media (min-width: 1200px) {
+  .section-container {
+    gap: 30px;
+  }
+
+  .section {
+    flex: 1 1 30%;
+  }
+
+  .container div {
+    flex: 1 1 30%;
+  }
+}
